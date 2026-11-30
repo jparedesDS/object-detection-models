@@ -11,7 +11,7 @@
 [![Classes](https://img.shields.io/badge/Classes-1-22D3EE)](#class-labels)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97_Model-FFD21E)](https://huggingface.co/jparedesDS/fluorescent-penetrant-inspection)
 
-[← Model zoo](../../README.md) · [Full catalog](../../docs/model-zoo.md) · [Training guide](../../docs/training-guide.md)
+[← Model zoo](../../README.md) · [Write-up](https://jparedesds.com/en/blog/2026/11/25/fluorescent-penetrant-inspection/) · [Full catalog](../../docs/model-zoo.md) · [Training guide](../../docs/training-guide.md)
 
 </div>
 

@@ -12,7 +12,7 @@
 [![Licencia](https://img.shields.io/badge/Licencia-MIT-22C55E)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/jparedesDS/object-detection-models?style=flat&color=f5c518)](https://github.com/jparedesDS/object-detection-models/stargazers)
 
-[Model Zoo](#-model-zoo) · [Proyectos](#-proyectos) · [Inicio rápido](#-inicio-rápido) · [Herramientas](#-herramientas-de-entrenamiento-y-etiquetado) · [Documentación](docs/) · [Portfolio](https://www.jparedesds.com) · [English](README.md)
+[Model Zoo](#-model-zoo) · [Proyectos](#-proyectos) · [Inicio rápido](#-inicio-rápido) · [Herramientas](#-herramientas-de-entrenamiento-y-etiquetado) · [Documentación](docs/) · [Portfolio](https://jparedesds.com/) · [Blog](https://jparedesds.com/en/blog/) · [English](README.md)
 
 </div>
 
@@ -38,8 +38,8 @@ Los proyectos cubren dos mundos muy distintos — ensayos no destructivos indust
 
 | Modelo | Arquitectura | Tarea | Clases | mAP@50 | mAP@50-95 | Enlaces |
 |---|---|---|:---:|:---:|:---:|---|
-| **Detección de defectos de soldadura** | YOLO11x | Inspección de cordones de soldadura | 4 | **0.842** | **0.632** | [HF](https://huggingface.co/jparedesDS/welding-defects-detection) · [Docs](projects/welding-defects-detection/) |
-| **Inspección por líquidos penetrantes** | YOLO11l | Ensayo de líquidos penetrantes (FPI/PT/LPI) | 1 | **0.793** | **0.379** | [HF](https://huggingface.co/jparedesDS/fluorescent-penetrant-inspection) · [Docs](projects/fluorescent-penetrant-inspection/) |
+| **Detección de defectos de soldadura** | YOLO11x | Inspección de cordones de soldadura | 4 | **0.842** | **0.632** | [HF](https://huggingface.co/jparedesDS/welding-defects-detection) · [Docs](projects/welding-defects-detection/) · [Blog](https://jparedesds.com/en/blog/2026/11/23/welding-defects-detection/) |
+| **Inspección por líquidos penetrantes** | YOLO11l | Ensayo de líquidos penetrantes (FPI/PT/LPI) | 1 | **0.793** | **0.379** | [HF](https://huggingface.co/jparedesDS/fluorescent-penetrant-inspection) · [Docs](projects/fluorescent-penetrant-inspection/) · [Blog](https://jparedesds.com/en/blog/2026/11/25/fluorescent-penetrant-inspection/) |
 
 ### Esports y videojuegos
 
@@ -50,7 +50,7 @@ Los proyectos cubren dos mundos muy distintos — ensayos no destructivos indust
 | **CS2 Jugadores · YOLOv10m** | YOLOv10m | Detección de cuerpo y cabeza en CS2 | 4 | — | — | [HF](https://huggingface.co/jparedesDS/cs2-yolov10m) · [Docs](projects/cs2-players-detection/) |
 | **CS2 Jugadores · YOLOv10b** | YOLOv10b | Detección de cuerpo y cabeza en CS2 | 4 | **0.850** | **0.635** | [HF](https://huggingface.co/jparedesDS/cs2-yolov10b) · [Docs](projects/cs2-players-detection/) |
 | **CS2 Jugadores · YOLO12s** | YOLO12s | Detección de cuerpo y cabeza en CS2 | 4 | **0.717** | **0.453** | [HF](https://huggingface.co/jparedesDS/cs2_yolo12s) · [Docs](projects/cs2-players-detection/) |
-| **CS2 Armas · YOLO12m** | YOLO12m | Clasificación de armas de CS2 | 19 | **0.993** | **0.871** | [HF](https://huggingface.co/jparedesDS/cs2-yolo12m-weapon-detection) · [Docs](projects/cs2-weapon-detection/) |
+| **CS2 Armas · YOLO12m** | YOLO12m | Clasificación de armas de CS2 | 19 | **0.993** | **0.871** | [HF](https://huggingface.co/jparedesDS/cs2-yolo12m-weapon-detection) · [Docs](projects/cs2-weapon-detection/) · [Blog](https://jparedesds.com/en/blog/2026/11/29/cs2-weapon-detection/) |
 | **Valorant Jugadores · YOLOv10b** | YOLOv10b | Detección de cuerpo y cabeza en Valorant | 2 | **0.925** | **0.631** | [HF](https://huggingface.co/jparedesDS/valorant-yolov10b) · [Docs](projects/valorant-players-detection/) |
 | **Valorant Jugadores · YOLO11m** | YOLO11m | Detección de cuerpo y cabeza en Valorant | 2 | **0.931** | **0.655** | [HF](https://huggingface.co/jparedesDS/valorant-yolo11m) · [Docs](projects/valorant-players-detection/) |
 | **Deadlock Jugadores · YOLO11l** | YOLO11l | Detección de eventos de combate en Deadlock | 4 | **0.856** | **0.486** | [HF](https://huggingface.co/jparedesDS/deadlock-yolo11l) · [Docs](projects/deadlock-players-detection/) |
